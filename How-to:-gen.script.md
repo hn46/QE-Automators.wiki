@@ -1,5 +1,7 @@
 gen.script genarates input files and scrpits to run on QE.  
+
 You can set the most altered parameters using the variables in the _INPUT SIDE_ and create your own if you like. You can go through the code to change less altered parameters.  
+
 __DO NOT PUT SPACES IN THE NAMES OF FILES AND FOLDERS. IT WILL BREAK.__ You can you underscores.
 
 ## `NPP` For setting MPI
