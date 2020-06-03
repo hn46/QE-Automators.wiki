@@ -1,4 +1,6 @@
-gen.script genarates input files and scrpits to run on QE.
+gen.script genarates input files and scrpits to run on QE.  
+You can set the most altered parameters using the variables in the _INPUT SIDE_ and create your own if you like. You can go through the code to change less altered parameters.  
+__DO NOT PUT SPACES IN THE NAMES OF FILES AND FOLDERS. IT WILL BREAK.__ You can you underscores.
 
 ## `NPP` For setting MPI
 * Put the number of cores (_physical_ cores, not _logical_) you want the simulation to run on to. (__Recommanded__ for parallel version of QE)
@@ -29,6 +31,7 @@ gen.script genarates input files and scrpits to run on QE.
 |`D_PREF`|Name of the folder|
 
 ## Paths
+All the output files will be saved in `/$D_INN/$D_PREF/OUT` folder
 
 |Keyword|Description|
 |-|-|
@@ -102,3 +105,5 @@ These values are for the 2nd layer only.
 |`KBAND_CB`|`kband` for CB|
 |`KPOINT_VB`|`kpoint` for VB|
 |`KPOINT_CB`|`kpoint` for CB|
+
+
