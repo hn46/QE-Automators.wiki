@@ -26,7 +26,7 @@ Provide your prefix in `PREFIX` when manual prefix is on.
 |Keyword|Description|
 |-|-|
 |`AUTO_KP_FROM_BAND_NSCF_INPUT`|`1` for automatically getting the names of K points (high symmetry points). `0` for manually providing it through `KP_NAME`|
-|`KP_NAME`| For manually providing the names of the K points when `AUTO_KP_FROM_BAND_NSCF_INPUT=0`. Use "{/Symbol G}" for gamma. eg. `(M "{/Symbol G}" K M)`|
+|`KP_NAME`| For manually providing the names of the K points when `AUTO_KP_FROM_BAND_NSCF_INPUT=0`. Use "{/Symbol G}" or Γ for gamma. eg. `(M "{/Symbol G}" K M)`|
 |`Y_RANGE_BND`|Plotting range in the Y axis (`yrange`). Put the values as `(lowerLimit upperLimit)` eg. `(-5 4)`. Keep it empty like this `( )` for plotting the whole range|
 |`DRAW_VERTICAL_LINES`|Draw lines at the high symmetry points|
 |`VERTICAL_LINE_COLOR`|Color of the vertical lines|
