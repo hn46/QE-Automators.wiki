@@ -9,7 +9,7 @@ D_INN="/home/user/folder/$D_PREF"
 Running `gen.script` will give you a folder named `graphene` and you have to put this folder in `/home/user/folder`.
 
 # Definition of the used variables
-## `NPP` For setting MPI
+## `NPP` for setting MPI
 * Put the number of cores (_physical_ cores, not _logical_) you want the simulation to run on to. (__Recommended__ for parallel version of QE)
 * Use `-1` for not using MPIRUN for simulation. __You must use it if you are running serial version of QE or else mpirun will run copies of the same simulation instead of dividing the workload between the cores__
 
