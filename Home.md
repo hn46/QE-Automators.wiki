@@ -4,4 +4,4 @@ __DISCLAIMER: IF YOU ARE A BEGINNER IN THIS FIELD OF SEMICONDUCTOR THEN YOU SHOU
 
 Resources for learning about simulation is provided in the [Resources page](https://github.com/hn46/QE-Automators/wiki/Resources).
 
-__NOTE:__ It has been created keeping Linux users in mind. For Windows/Mac users, you have to make changes yourself and I will help if you face problems.
+__NOTE:__ It has been created keeping Linux users in mind. For Windows/Mac users, you have to make changes yourself and I will help if you face problems. But __using Linux is recommended.__
