@@ -25,7 +25,7 @@ Running `gen.script` will give you a folder named `graphene` and you have to put
 |`CRE_DOS_NSCF`| DOS NSCF |
 |`CRE_DOS`| DOS (outputs plot-able files of DOS) |
 |`CRE_PROJWFC`| PDOS |
-|`CRE_PP_SCF`| SCF| for Charge density difference (CDD) or Space charge denisity distribution |
+|`CRE_PP_SCF`| SCF| for Charge density difference (CDD) or Space charge density distribution |
 |`CRE_PP`| CDD (outputs plot-able files of CDD) |
 |`CRE_VB_CB`| for Space charge density distribution of VB and CB (outputs plot-able files) |
 

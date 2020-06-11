@@ -69,5 +69,5 @@ Provide your prefix in `PREFIX` when manual prefix is on.
 |`COLORS_HETER`|Color of the line for heterostructure|
 |`LINE_WIDTH_PDOS`|Line width|
 
-If you are not sure about how many colors you need to set, you can run the code once (and obviously running like this will give error but it's ok for this time.) and look for `SET UNIQUE COLORS` in the output of the terminal.
+If you are not sure about how many colors you need to set, you can run the code once (and obviously running like this will give error but it's OK for this time.) and look for `SET UNIQUE COLORS` in the output of the terminal.
 
