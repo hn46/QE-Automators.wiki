@@ -1,14 +1,17 @@
 # Resources
-These were saved as my bookmarks over the course of 4th/senior year. Here, I have tried to organize them but not perfectly because I'm lazy :laughing: . So, you need to do the work of finding the right things yourself :disappointed: . You should read the references thoroughly but you don't need to finish all at once. Start with the most important and basic ones as described in the tutorials and then go for more details and more parameters (and there will be some that you would never need to use). The key to QE simulation is knowing what parameter do what and understanding the output files (And of course, you need to understand the physics behind the simulations as well). And this takes a lot of time, so don't get overwhelmed and depressed. Start with small structures and practice. Best of luck. :smiley: :+1: 
+These were saved as my bookmarks over the course of 4th/senior year. Here, I have tried to organize them but not perfectly because I'm lazy :laughing: . So, you need to do the work of finding the right things yourself :disappointed: . And also you can find lots of good resources on YouTube just by searching "Quantum Espresso", so I haven't include those. You should read the references thoroughly (as much as need and as much you can) but you don't need to finish all at once. Start with the most important and basic ones as described in the tutorials and then go for more details and more parameters (and there will be some that you would never need to use). The key to QE simulation is knowing what parameter do what and understanding the output files. And the key to understanding the physics behind the simulations is understanding DFT. And this takes a lot of time, so don't get overwhelmed and depressed. Start with small structures and practice. Best of luck. :smiley: :+1: 
 
 ## Basics
-1. [Fundamentals and applications of density functional theory - YouTube](https://www.youtube.com/watch?v=SXvhDLCycxc)
-2. [quantum ESPRESSO tutorial — qe-tutorial 2.0 ドキュメント](http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/)  
-3. [5. Structural Optimization — qe-tutorial 2.0 Documentation](http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/graphene_geo_opt.html)  
-4. [Graphene with PWSCF - Francesco Buonocore CMAST Website 2.0](http://www.afs.enea.it/buonocor/graphene-with-pwscf.html)  
-5. [QuantumEspresso(Open) - PukiWiki](http://flex.phys.tohoku.ac.jp/english/pukiwiki-e/index.php?QuantumEspresso(Open))  
-6. [Quantum Espresso for Experimentalists](http://quantumbarista.blogspot.com/)  
-7. [Calculation band structure via Quantum ESPRESSO + PWGUI + VNL Thai version - YouTube](https://www.youtube.com/watch?v=HJTwt67F0Ds)  
+1. [Fundamentals and applications of density functional theory - YouTube](https://www.youtube.com/watch?v=SXvhDLCycxc)  
+2. [Fundamentals and applications of density functional theory.pdf](https://www.scribd.com/document/401859738/VSL-talk-pdf)  
+3. [quantum ESPRESSO tutorial — qe-tutorial 2.0 ドキュメント](http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/)  
+4. [QE-tutorial](https://flex.phys.tohoku.ac.jp/english/pukiwiki-e/index.php?plugin=attach&refer=QuantumEspresso(Open)&openfile=QE-Tutorial.pdf)  
+5. [DFT-hands-on-nguyen](https://flex.phys.tohoku.ac.jp/QE/workshop_QE_2016/DFT-hands-on-nguyen.pdf)  
+6. [5. Structural Optimization — qe-tutorial 2.0 Documentation](http://www.stat.phys.titech.ac.jp/SATL_qe_tutorial/graphene_geo_opt.html)  
+7. [Graphene with PWSCF - Francesco Buonocore CMAST Website 2.0](http://www.afs.enea.it/buonocor/graphene-with-pwscf.html)  
+8. [QuantumEspresso(Open) - PukiWiki](http://flex.phys.tohoku.ac.jp/english/pukiwiki-e/index.php?QuantumEspresso(Open))  
+9. [Quantum Espresso for Experimentalists](http://quantumbarista.blogspot.com/)  
+10. [Calculation band structure via Quantum ESPRESSO + PWGUI + VNL Thai version - YouTube](https://www.youtube.com/watch?v=HJTwt67F0Ds)  
 
 ## Intermediate
 1. [Unified Pseudopotential Format - QUANTUMESPRESSO](https://www.quantum-espresso.org/pseudopotentials/unified-pseudopotential-format)  
@@ -16,6 +19,10 @@ These were saved as my bookmarks over the course of 4th/senior year. Here, I hav
 3. [How to calculate band decomposed charge density for the VBM and CBM in quantum espresso?](https://www.researchgate.net/post/How_to_calculate_band_decomposed_charge_density_for_the_VBM_and_CBM_in_quantum_espresso)  
 4. [Pseudopotentials - QUANTUMESPRESSO](https://www.quantum-espresso.org/pseudopotentials)  
 5. [newton.exeter.ac.uk](https://newton.exeter.ac.uk/research/qsystems/people/coomer/dft_intro.html)  
+
+## Book references
+1. _Density Functional Theory - A Practical Introduction_ by David Sholl, Janice A Steckel
+2. _Computational Materials Science_ by Lee, June Gunn
 
 ## QE ref
 1. [pw.x: input description](https://www.quantum-espresso.org/Doc/INPUT_PW.html)  
@@ -40,6 +47,7 @@ These were saved as my bookmarks over the course of 4th/senior year. Here, I hav
 14. [Video Lectures | Atomistic Computer Modeling of Materials (SMA 5107)   | Materials Science and Engineering | MIT OpenCourseWare](https://ocw.mit.edu/courses/materials-science-and-engineering/3-320-atomistic-computer-modeling-of-materials-sma-5107-spring-2005/video-lectures/)  
 15. [23ca462f8cbc6d9cb3868c069f47dc3aa59d.pdf](https://pdfs.semanticscholar.org/c847/23ca462f8cbc6d9cb3868c069f47dc3aa59d.pdf)  
 16. [Disadvantages of Pseudopotentials](http://cmt.dur.ac.uk/sjc/thesis_mcg/node27.html)  
+
 
 ## Installation
 1. [https://osuginoissp.wixsite.com/mysite/a-install-quantum-espresso](http://osuginoissp.wixsite.com/mysite/a-install-quantum-espresso)  
