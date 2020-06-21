@@ -4,9 +4,9 @@ __Note: For using using this plotting script you must generate your input files 
 For plotting put the `plotting_new.script` in the folder of your input files after you have finished simulating.  
 eg. path of your input files is `/home/user/Structure_1/` and output files is `/home/user/Structure_1/OUT`, then put `plotting_new.script` in `/home/user/Structure_1/`  
 
-Note that only the most common argument used in gnuplot are specified by the script to keep the script simple. Further modification and fine-tuning should be done using the output scripts (which are explained below), got after running plotting.script
+Note that only the most common arguments used in gnuplot are specified by the variables of the `plotting.script` to keep the script simple. Further modification and fine-tuning should be done using the output scripts (which are explained below), got after running plotting.script.
 
-After running successfully you will get output window or picture as specified in your script. It will also generate scripts for `gnuplot` as well. The names are as follows
+After `plotting.script` running successfully you will get output windows or pictures(`<prefix>.png`) as specified in your script. It will also generate scripts for `gnuplot` as well. The names are as follows
 
 |Simulation type|Output script (`gnuplot`)|
 |-|-|
