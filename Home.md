@@ -4,7 +4,7 @@ Resources for learning about simulation is provided in the [Resources page](http
 
 __NOTE:__ It has been created keeping Linux users in mind. For Windows/Mac users, you have to make changes yourself and I will help if you face problems. But __using Linux is recommended.__  
 
-You should have knowledge on
+You should have knowledge on,
 * Quantum Espresso (obviously :laughing:)
 * Gnuplot (needed for plotting stuffs)
 * Basics of Bash (not mandatory but helpful while using the scripts. If you want, you can only learn the things mentioned below.)
