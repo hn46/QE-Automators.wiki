@@ -14,14 +14,14 @@ You should have knowledge on
 * Variables
 * If condition
 * For loop
+* Arrays
 * Shebang : `#!/bin/bash`,`#!/usr/bin/gnuplot -persist`
 
 ### Used Linux commands
-* grep
-* awk
-* pwd
 * ls
-* cat
-* tr
-* touch
 * mkdir
+* grep
+* cat
+* touch
+* awk
+* tr
