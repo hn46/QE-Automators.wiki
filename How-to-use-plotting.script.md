@@ -4,6 +4,18 @@ __Note: For using using this plotting script you must generate your input files 
 For plotting put the `plotting_new.script` in the folder of your input files after you have finished simulating.  
 eg. path of your input files is `/home/user/Structure_1/` and output files is `/home/user/Structure_1/OUT`, then put `plotting_new.script` in `/home/user/Structure_1/`  
 
+Note that only the most common argument used in gnuplot are specified by the script to keep the script simple. Further modification and fine-tuning should be done using the output scripts (which are explained below), got after running plotting.script
+
+After running successfully you will get output window or picture as specified in your script. It will also generate scripts for `gnuplot` as well. The names are as follows
+
+|Simulation type|Output script (`gnuplot`)|
+|-|-|
+|Band|`Plot_band_<prefix>.script`|
+|DOS|`Plot_dos_<prefix>.script`|
+|PDOS|`Plot_pdos_<prefix>.script`|
+
+You don't need to run them if run you have run `plotting.script`. Because `plotting.script` generates and runs these files when `plotting.script` is executed. But you can further modify and fine tune those output script files easily to get your intended output plot. If you have made your intended changes in these output script files, you need to run these output script files and not `plotting.script` file. Running `plotting.script` will overwrite any changes done to the output script files. These files are for `gnuplot`, so you can copy paste the command written in these output script files in `gnuplot` for further verification.
+
 # Definition of the used variables
 ## Switches
 * Use `1` for generating that file and `O` for not generating.
