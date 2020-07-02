@@ -15,6 +15,9 @@ You should have knowledge on,
 * If condition
 * For loop
 * Arrays
+* `$( )`
+* `(( ))`
+* `[[ ]]`
 * Shebang : `#!/bin/bash`,`#!/usr/bin/gnuplot -persist`
 
 ### Used Linux commands
