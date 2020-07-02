@@ -1,12 +1,12 @@
 # Introduction
-gen.script generates input files and scripts to run on QE.  
+gen.sh generates input files and scripts to run on QE.  
 
 You can set the most altered parameters using the variables in the _INPUT SIDE_ and create your own if you like. You can go through the code to change less altered parameters. __DO NOT PUT SPACES IN THE NAMES OF FILES AND FOLDERS. IT WILL BREAK.__ You can you underscores. You get a folder after running the script and you have to put the folder in path you defined in `D_INN` variable (description ont this is provided below). Say, your have put as following
 ```
 D_PREF=graphene
 D_INN="/home/user/folder/$D_PREF"
 ```
-Running `gen.script` will give you a folder named `graphene` and you have to put this folder in `/home/user/folder`.
+Running `gen.sh` will give you a folder named `graphene` and you have to put this folder in `/home/user/folder`.
 
 # Definition of the used variables
 ## `NPP` for setting MPI
