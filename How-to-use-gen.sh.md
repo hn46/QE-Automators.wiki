@@ -58,7 +58,6 @@ You can search the Equivalent syntax in the website of QE reference
 |`ECUTRHO`|`ecutrho`|
 |`ATOM_SPE`|`ATOMIC SPECIES`|
 |`ATOM_POS`|`ATOMIC POSITIONS`|
-|`NGAUSS`|`ngauss` (needed for only PDOS)|
 |`COORDINATE_TYPE`|defines the coordinate type (only for relax calc)|
 
 ## K points
