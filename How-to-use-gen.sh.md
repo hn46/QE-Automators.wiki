@@ -18,6 +18,7 @@ Running `gen.sh` will give you a folder named `graphene` and you have to put thi
 
 |Keyword|File type|
 |-|-|
+|`CRE_VC_RLX`| VC-Relax |
 |`CRE_RLX`| Relax |
 |`CRE_SCF`| SCF |
 |`CRE_BAND_NSCF`| Band NSCF |
@@ -28,6 +29,7 @@ Running `gen.sh` will give you a folder named `graphene` and you have to put thi
 |`CRE_PP_SCF`| SCF| for Charge density difference (CDD) or Space charge density distribution |
 |`CRE_PP`| CDD (outputs plot-able files of CDD) |
 |`CRE_VB_CB`| for Space charge density distribution of VB and CB (outputs plot-able files) |
+|`CRE_PH`| Phonon dispersion |
 
 
 ## Name of the files and folder
@@ -109,4 +111,13 @@ These values are for the 2nd layer only.
 |`KBAND_CB`|`kband` for CB|
 |`KPOINT_VB`|`kpoint` for VB|
 |`KPOINT_CB`|`kpoint` for CB|
+---
+## FOR PHONON DISPERSION ONLY
+|Keyword|Equivalent of|
+|-|-|
+|`NQ1`|`nq1`|
+|`NQ2`|`nq2`|
+|`NQ3`|`nq3`|
+
+- Put required Q points in `Q_POINTS` section in the same format as `K_BANDS`.
 
