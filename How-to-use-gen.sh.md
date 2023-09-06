@@ -119,5 +119,5 @@ These values are for the 2nd layer only.
 |`NQ2`|`nq2`|
 |`NQ3`|`nq3`|
 
-- Put required Q points in `Q_POINTS` section in the same format as `K_BANDS`.
+- Put required Q points in `Q_POINTS` section in similar format as `K_BANDS`.
 
